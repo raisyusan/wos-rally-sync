@@ -28,3 +28,7 @@
 - モダンブラウザ（iOS Safari / Android Chrome / デスクトップ各ブラウザ）に対応しています。
 - iOS Safari では、コピー処理をボタンのタップ内で同期的に実行し、`execCommand('copy')` のフォールバックも備えています。
 - **Windows 11 + Google Play Games（ベータ版）で貼り付ける場合**: Chrome / Edge では改行が二重になることがあります。Firefox からコピーすると改行が保たれ、正しく貼り付けられます。
+
+## ライセンス
+
+[MIT License](LICENSE) です。
