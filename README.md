@@ -25,9 +25,9 @@
 
 ## 対応環境と注意
 
-- モダンブラウザ（iOS Safari / Android Chrome / デスクトップ各ブラウザ）に対応しています。
-- iOS Safari では、コピー処理をボタンのタップ内で同期的に実行し、`execCommand('copy')` のフォールバックも備えています。
-- **Windows 11 + Google Play Games（ベータ版）で貼り付ける場合**: Chrome / Edge では改行が二重になることがあります。Firefox からコピーすると改行が保たれ、正しく貼り付けられます。
+- 動作確認は **Windows 11** と **Android** で実施しています。
+- モダンブラウザに対応しています。iOS Safari では、コピー処理をボタンのタップ内で同期的に実行し、`execCommand('copy')` のフォールバックも備えています。
+- **Windows PC で Google Play Games（ベータ版）に貼り付ける場合**: Windows の Chrome / Edge はクリップボード書き込み時に改行コードを LF から CRLF へ変換するため、貼り付け時に余分な改行が入ります。Firefox は LF のまま書き込めるため正常に貼り付けられます。このため Windows の Chrome / Edge は対象外とし、**Firefox を推奨**します。
 
 ## ライセンス
 
